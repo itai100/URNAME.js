@@ -5,7 +5,7 @@ local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/
 local SaveManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/SaveManager.lua"))()
 local InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/dawid-scripts/Fluent/master/Addons/InterfaceManager.lua"))()
 local Window = Fluent:CreateWindow({
-    Title = "Be a Lucky Block",
+    Title = "Be a Lucky Block",4
     SubTitle = "by Phemonaz",
     TabWidth = 160,
     Size = UDim2.fromOffset(550, 430),
@@ -493,7 +493,7 @@ RBTD:OnChanged(function(state)
     if state then
         storedParts = {}
         for _, obj in ipairs(folder:GetChildren()) do
-            if obj.Name ~= "base14" then
+            if obj.Name ~= "base15" then
                 table.insert(storedParts, obj)
                 obj.Parent = nil
             end
@@ -514,7 +514,7 @@ Tabs.Brainrots:AddButton({
     Title = "Teleport to End",
     Callback = function()
         local modelsFolder = workspace:WaitForChild("RunningModels")
-        local target = workspace:WaitForChild("CollectZones"):WaitForChild("base14")
+        local target = workspace:WaitForChild("CollectZones"):WaitForChild("base15")
         for _, obj in ipairs(modelsFolder:GetChildren()) do
             if obj:IsA("Model") then
                 if obj.PrimaryPart then
@@ -550,7 +550,7 @@ AutoFarmToggle:OnChanged(function(state)
                 local humanoid = character:WaitForChild("Humanoid")
                 local userId = player.UserId
                 local modelsFolder = workspace:WaitForChild("RunningModels")
-                local target = workspace:WaitForChild("CollectZones"):WaitForChild("base14")
+                local target = workspace:WaitForChild("CollectZones"):WaitForChild("base15")
                 root.CFrame = CFrame.new(715, 39, -2122)
                 task.wait(0.3)
                 humanoid:MoveTo(Vector3.new(710, 39, -2122))
